@@ -3,3 +3,12 @@ body{
     background-image: url(../assets/fundo_gp_1.jpg);
     background-size: cover;
 }
+
+#navbar1 {
+    background-color: rgba(253, 147, 48, 0.829);
+}
+
+#entrar{
+    background-color: rgb(255, 153, 0);
+    color: white;
+}
