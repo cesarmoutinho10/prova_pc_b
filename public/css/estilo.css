@@ -1,0 +1,8 @@
+body{background:linear-gradient(160deg,#fff6ec,#ffe3d1) fixed;padding-top:130px}
+html{scroll-padding-top:140px}
+.aviso{background:#222;color:#fff;text-align:center;font-size:.75rem;padding:4px 8px}
+.btn-supley{background:#c94a00;border-color:#c94a00;color:#fff}
+.btn-supley:hover,.btn-supley:focus-visible{background:#a63d00;border-color:#a63d00;color:#fff}
+.nav-link{color:#333}
+.titulo{font-size:1.5rem;font-weight:700;margin:1rem 0}
+.social{font-size:1.4rem;color:#c94a00;display:flex;justify-content:center;gap:1.25rem;margin-bottom:.5rem}

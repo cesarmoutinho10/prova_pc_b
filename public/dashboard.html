@@ -1,121 +1,43 @@
 <!doctype html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>GoodPay</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="./bootstrap/styles_complements.css">
+    <meta name="robots" content="noindex">
+    <title>Área do cliente | Projeto acadêmico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./css/estilo.css" rel="stylesheet">
 </head>
-
-<body onload="loadUserStorage()">
-    <header>
-        <section name="navbar-site">
-            <nav class="navbar navbar-dark bg-dark fixed-top">
-                <div class="container">
-                    <a class="navbar-brand" href="#">
-                        <img src="./assets/logo_claro.png" alt="Logo Marca" width="45px" height="45px">
-                    </a>
-                    <div class="img-fluid">
-                        <img src="../public/assets/letreiro_claro.png" alt="Letreiro" width="25%">
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-instagram text-success"></i></h5>
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-youtube text-success"></i></h5>
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-facebook text-success"></i></h5>
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-twitter text-success"></i></h5>
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-tiktok text-success"></i></h5>
-                    </div>
-                    <div class="icon">
-                        <h5><i class="bi bi-line text-success"></i></h5>
-                    </div>
-                    <div class="btn-group">
-                        <button type="button" class="btn btn-success">
-                            <i class="bi bi-piggy-bank-fill text-white"></i> Seus Ecopoints
-                        </button>
-                        <button type="button" class="btn btn-success dropdown-toggle dropdown-toggle-split"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            <span class="visually-hidden">Ecopoints</span>
-                        </button>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Conta</a></li>
-                            <li><a class="dropdown-item" href="#">Histórico de Ecopoints</a></li>
-                            <li><a class="dropdown-item" href="#">Saldo e Extratos</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Sair da conta</a></li>
-                        </ul>
-                    </div>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
-                        aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar"
-                        aria-labelledby="offcanvasNavbarLabel">
-                        <div class="offcanvas-header">
-                            <img src="./assets/letreiro_claro.png" alt="Menu Titulo" width="100%">
-                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
-                                aria-label="Close"></button>
-                        </div>
-                        <div class="offcanvas-body bg-dark">
-                            <hr>
-                            <span id="load-extrato">
-                                javascript
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </nav>
-        </section>
-    </header>
-    <main>
-        <section name="area-assinante" style="margin-top: 5%;">
-            <div class="container">
-                <div class="card mb-3" style="max-width: 100%">
-                    <div class="row g-0">
-                        <div class="col-md-4">
-                            <span id="load-img"></span>
-                        </div>
-                        <div class="col-md-8">
-                            <div class="card-body">
-                                <h5 class="card-title" id="load-nome">Card title</h5>
-                                <p class="card-text" id="load-email">E-mail do usuário</p>
-                                <p class="card-text"><small class="text-body-secondary" id="load-data">data
-                                        atualizaçao</small>
-                                </p>
-                                <span id="login-extrato">
-                                    javascript
-                                </span>
-                            </div>
-                        </div>
-                    </div>
+<body onload="carregarPainel()">
+<header class="fixed-top">
+    <div class="aviso">Projeto acadêmico • Este não é o site oficial da Supley • Dados de acesso fictícios</div>
+    <nav class="navbar bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html"><img src="./assets/logo-supley.png" alt="Supley - início" height="52"></a>
+            <div class="d-flex gap-2">
+                <a class="btn btn-outline-secondary" href="./index.html"><i class="bi bi-house"></i> Início</a>
+                <button class="btn btn-supley" type="button" onclick="sair()"><i class="bi bi-box-arrow-right"></i> Sair</button>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="container">
+    <div class="card mb-3">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-3 text-center p-3"><img src="./assets/icone-s.png" alt="" class="img-fluid" style="max-height:200px"></div>
+            <div class="col-md-9">
+                <div class="card-body">
+                    <h1 class="card-title h4" id="nome"></h1>
+                    <p><span class="badge text-bg-success fs-6" id="saldo"></span> <span class="badge text-bg-primary fs-6" id="pontos"></span></p>
+                    <h2 class="h6">Extrato</h2>
+                    <ul class="list-group" id="extrato"></ul>
                 </div>
             </div>
-        </section>
-    </main>
-    <footer>
-        <script src="./engine/index.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-            crossorigin="anonymous"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
-            integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
-            crossorigin="anonymous"></script>
-    </footer>
-
+        </div>
+    </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script src="./engine/index.js"></script>
 </body>
-
 </html>
